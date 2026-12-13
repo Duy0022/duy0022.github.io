@@ -1,0 +1,45 @@
+.duy header{position:relative;padding:22px 6%;border-bottom:1px solid #d7dbd2}
+.duy header nav,.actions,.jump,.apps,.apps span{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.duy header nav{gap:clamp(18px,3vw,60px)}
+.duy header a:hover,.jump a:hover{color:#b44322}
+.duy #about{padding-top:3.5vw;border:0}
+.intro{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:6%}
+.intro h1{font:700 clamp(70px,8.8vw,162px)/.94 Arial;letter-spacing:-.085em;margin:28px 0}
+.intro h1 em{display:block}
+.intro h3{font-size:clamp(24px,2.4vw,40px)}
+.intro figure{margin:0;position:relative}
+.intro figure>img{width:100%;height:clamp(470px,70vh,850px);object-fit:cover;object-position:50% 44%;border-radius:48% 48% 8px 8px}
+.orbit{position:absolute;bottom:5%;left:-11%;width:32%;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#f7f6ee;box-shadow:0 12px 28px #14201c18}
+.orbit #film{width:200%;height:125%;max-width:none;left:-90%;top:-10%}
+.duy .actions .cta:hover{color:white}
+.storyline,.cert{display:grid;grid-template-columns:35% 1fr;gap:5%;border-top:1px solid #b9c1b5;padding:32px 0}
+.storyline{margin:6vw 0 2vw;border-bottom:1px solid #b9c1b5}
+.storyline p{font:clamp(21px,2vw,34px)/1.4 Georgia;margin:12px 0}
+.tools,.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw}
+.tools h4{font-size:21px;margin:10px 0}
+.tools p{font-size:16px}
+.apps{gap:14px 19px}.apps span{font-size:14px;gap:7px;font-weight:600}.apps img{object-fit:contain}
+#achievements{background:#073e32;color:#fbf9ee}
+#achievements em,.numbers strong{color:#d6f0ac}
+#achievements article{border-top:1px solid #ffffff50;padding:2vw 0}
+#achievements details{padding:16px 0}
+#achievements summary{font-size:16px}
+.numbers{margin:2vw 0 1vw}.numbers strong{display:block;font:normal clamp(50px,5.8vw,100px)/1.25 Georgia;letter-spacing:-.05em}
+.duy #projects{padding-bottom:4vw}.jump a,#work>a{border-bottom:1px solid}
+.duy :is(#gallery,#work,#years-in-bloom) h2{font-size:clamp(40px,5vw,88px)}
+.duy :is(#gallery,#work,#years-in-bloom){padding-top:4vw;padding-bottom:4vw}
+.cert h3{margin-top:0;font-size:clamp(24px,2.5vw,48px)}
+@media(max-width:850px){
+.duy header{gap:16px;padding:15px 5%}.duy header nav{gap:6px 16px;justify-content:flex-end}.duy header nav a{font-size:13px}
+.duy header>a{flex-shrink:0}.duy header img{width:46px}
+.intro,.tools,.storyline,.cert{grid-template-columns:1fr;gap:16px}
+.intro figure{grid-row:1;width:min(68%,300px);margin:auto}
+.intro figure>img{height:clamp(200px,31vh,320px);border-radius:50%}
+.intro h1{font-size:12.6vw;margin:12px 0}.intro h1 em{display:inline}
+.intro h3{font-size:22px;margin:12px 0}.intro p{font-size:16px;margin:12px 0 20px}
+.duy #about{padding-top:20px}.duy .actions{gap:15px}.duy .actions :is(a,button){font-size:13px}
+.storyline{margin:36px 0;padding:18px 0}.storyline h3{margin-bottom:0}
+.numbers{gap:10px;font-size:13px;margin:25px 0 10px}.numbers strong{font-size:clamp(29px,7.5vw,52px)}
+.duy :is(#gallery,#work,#years-in-bloom,#projects){padding-block:48px}
+.jump{gap:15px}.cert{gap:4px}
+}
